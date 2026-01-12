@@ -1,0 +1,2 @@
+PS C:\Users\ashel\OneDrive\Documents\OSU\Coding Projects\CS 261\Week 1> python .\system_test.py
+This is an acceptable version of Python, version 3.14.
